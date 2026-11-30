@@ -1,0 +1,86 @@
+# Python environments and generated files
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Jupyter runtime state
+.ipynb_checkpoints/
+
+# Local data and generated model/results
+/data/
+/outputs/
+_archive/
+/docs/
+GITHUB_UPLOAD_MANIFEST.md
+PROJECT_FILE_AUDIT.md
+*.RData
+*.rdata
+*.rda
+*.rds
+*.keras
+*.h5
+*.joblib
+*.npz
+*.parquet
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+*.pem
+*.key
+
+# Frontend dependencies and build/test output
+node_modules/
+/frontend/dist/
+/frontend/coverage/
+/frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# Editor and operating-system files
+.tsupgrader/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and database files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-journal
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
